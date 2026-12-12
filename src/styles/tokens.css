@@ -1,0 +1,25 @@
+:root {
+  /* Base off-white canvas — clean, airy, warm coastal morning */
+  --bg-canvas: #faf8f4;
+  --bg-canvas-rgb: 250, 248, 244;
+
+  /* Saturated Spring pastel palette */
+  --pastel-sky: #62c4ff;
+  --pastel-aqua: #45d7c6;
+  --pastel-mint: #6ce09c;
+  --pastel-buttercup: #ffd857;
+  --pastel-rose: #ff849d;
+  --pastel-lavender: #9a96ff;
+
+  /* Typography & stained-glass lead ink */
+  --ink-primary: #1f2e37;
+  --ink-secondary: #485b66;
+  --ink-muted: #748791;
+
+  /* Fonts — pure editorial serif pairing */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+
+  /* Layout & Safe Areas */
+  --nav-height: 64px;
+}

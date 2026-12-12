@@ -1,0 +1,98 @@
+.haley-stage-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.haley-canvas-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Central hit box allows full 360° drag-orbiting while keeping top/bottom viewport margins scrollable */
+.haley-orbit-hitbox {
+  position: relative;
+  width: min(820px, 90vw);
+  height: min(540px, 56dvh);
+  margin-top: 24px;
+  cursor: grab;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.haley-orbit-hitbox.is-interactive {
+  pointer-events: auto;
+}
+
+.haley-orbit-hitbox:active {
+  cursor: grabbing;
+}
+
+.haley-orbit-hint {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  pointer-events: none;
+  opacity: 0.82;
+}
+
+/* Minimal borderless tab notice */
+.tab-preview-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  animation: toast-rise 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes toast-rise {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.tab-preview-toast__close {
+  border: none;
+  background: transparent;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-muted);
+  cursor: pointer;
+}

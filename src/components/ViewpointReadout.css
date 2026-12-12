@@ -1,0 +1,111 @@
+.viewpoint-pill {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid rgba(45, 58, 74, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(12px);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: #2c3846;
+  box-shadow: 0 6px 20px rgba(32, 48, 66, 0.08);
+  cursor: pointer;
+}
+
+.viewpoint-card {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  width: min(268px, calc(100vw - 32px));
+  border: 1px solid rgba(45, 58, 74, 0.14);
+  border-radius: 14px;
+  background: rgba(252, 251, 248, 0.86);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(28, 44, 62, 0.12);
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #26323f;
+  pointer-events: auto;
+}
+
+.viewpoint-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 11px;
+  border-bottom: 1px solid rgba(45, 58, 74, 0.1);
+}
+
+.viewpoint-card__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.viewpoint-card__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.viewpoint-icon-btn {
+  border: none;
+  background: transparent;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #4b5b6d;
+  cursor: pointer;
+}
+
+.viewpoint-icon-btn:hover {
+  background: rgba(45, 58, 74, 0.08);
+  color: #1c2733;
+}
+
+.viewpoint-grid {
+  margin: 0;
+  padding: 9px 12px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.viewpoint-grid__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.73rem;
+}
+
+.viewpoint-grid__row dt {
+  color: #5c6d7e;
+  font-weight: 500;
+}
+
+.viewpoint-grid__row dd {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.71rem;
+  color: #22303e;
+}
+
+.viewpoint-sub {
+  color: #6b7b8c;
+}
